@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# uv / virtualenv
+.venv/
+venv/
+
+# Training + export outputs
+runs/
+export/
+*.pt
+*.tflite
+*.onnx
+
+# Prepared TrashNet ImageFolder tree (re-create with prepare_trashnet.py)
+datasets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
